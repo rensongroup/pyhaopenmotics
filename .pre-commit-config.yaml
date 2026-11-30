@@ -7,7 +7,7 @@ ci:
 repos:
   # pyproject.toml
   - repo: https://github.com/henryiii/validate-pyproject-schema-store
-    rev: 2026.11.20
+    rev: 2026.11.27
     hooks:
       - id: validate-pyproject
 
@@ -55,7 +55,7 @@ repos:
           - --branch=master
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: "v2.31.2"
+    rev: "v2.31.3"
     hooks:
       - id: pyproject-fmt
 
@@ -69,7 +69,7 @@ repos:
         exclude: ^examples|^tests
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
     hooks:
       - id: check-github-workflows
 
@@ -131,7 +131,7 @@ repos:
       - id: pyupgrade
 
   - repo: https://github.com/PyCQA/pylint
-    rev: v4.1.4
+    rev: v4.1.5
     hooks:
       - id: pylint
         args: ["--rcfile=.pylintrc"]
