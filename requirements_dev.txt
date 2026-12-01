@@ -12,7 +12,7 @@ ruff>=0.17.6
 codespell>=2.4.3
 
 # hook framework for git, pre-commit, and more
-prek>=0.5.11
+prek>=0.5.12
 
 # Type Checking
 pyrefly>=1.5.0
